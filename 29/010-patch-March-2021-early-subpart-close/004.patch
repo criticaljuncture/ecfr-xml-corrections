@@ -1,0 +1,63 @@
+--- a/title-29.xml
++++ b/title-29.xml
+@@ -288898,11 +288898,9 @@
+ <DIV6 N="D" TYPE="SUBPART">
+ <HEAD>Subpart D—Provisions Applicable to Both Reporting and Disclosure Requirements</HEAD>
+-
+-</DIV6>
+-
+-<APPRO TYPE="N">(The information collection requirements contained in subpart D were approved by the Office of Management and Budget under control number 1210-0016)
++<TEXT><APPRO TYPE="N">(The information collection requirements contained in subpart D were approved by the Office of Management and Budget under control number 1210-0016)
+ 
+ 
+ </APPRO>
++</TEXT>
+ 
+ <DIV8 N="§ 2520.104-1" TYPE="SECTION">
+@@ -289566,14 +289564,14 @@
+ </DIV8>
+ 
++</DIV6>
++
+ 
+ <DIV6 N="E" TYPE="SUBPART">
+ <HEAD>Subpart E—Reporting Requirements</HEAD>
+-
+-</DIV6>
+-
+-<APPRO TYPE="N">(The information collection requirements contained in subpart E were approved by the Office of Management and Budget under control number 1210-0016)
++<TEXT><APPRO TYPE="N">(The information collection requirements contained in subpart E were approved by the Office of Management and Budget under control number 1210-0016)
+ 
+ 
+ </APPRO>
++</TEXT>
+ 
+ <DIV8 N="§ 2520.104a-1" TYPE="SECTION">
+@@ -289702,14 +289700,14 @@
+ </DIV8>
+ 
++</DIV6>
++
+ 
+ <DIV6 N="F" TYPE="SUBPART">
+ <HEAD>Subpart F—Disclosure Requirements</HEAD>
+-
+-</DIV6>
+-
+-<APPRO TYPE="N">(The information collection requirements contained in subpart F were approved by the Office of Management and Budget under control number 1210-0016)
++<TEXT><APPRO TYPE="N">(The information collection requirements contained in subpart F were approved by the Office of Management and Budget under control number 1210-0016)
+ 
+ 
+ </APPRO>
++</TEXT>
+ 
+ <DIV8 N="§ 2520.104b-1" TYPE="SECTION">
+@@ -290740,6 +290738,8 @@
+ </CITA>
+ </DIV9>
+ 
++</DIV6>
++
+ 
+ <DIV6 N="G" TYPE="SUBPART">
+ <HEAD>Subpart G—Recordkeeping Requirements</HEAD>

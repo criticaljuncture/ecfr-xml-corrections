@@ -1,0 +1,11 @@
+description: Restore the Title 29 Part 2520 Subpart D–F hierarchy after premature SGML closure.
+tags: structural
+status: approved
+issue_number:
+fr_doc:
+reference: https://criticaljuncture.basecamphq.com/projects/4648449-federal-register-2-0/posts/113698028
+
+patches:
+  '001':
+    first_issue_date: '2024-07-19'
+    last_issue_date: '2024-07-19'
