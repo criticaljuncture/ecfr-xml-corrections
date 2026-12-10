@@ -1,0 +1,11 @@
+description: Restore the Part 205 Subpart W hierarchy after premature closure at its OMB approval.
+tags: structural
+status: needs-review
+issue_number:
+fr_doc:
+reference: https://www.ecfr.gov/current/title-10/chapter-II/subchapter-A/part-205/subpart-W
+
+patches:
+  '001':
+    first_issue_date: '2022-08-09'
+    last_issue_date: '2100-01-01'
