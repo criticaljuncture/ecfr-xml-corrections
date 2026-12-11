@@ -18,4 +18,4 @@ patches:
   '004':
     first_issue_date: '2025-01-23'
     last_issue_date: '2100-01-01'
-    skip_on_next_from: '2026-10-07'
+    skip_on_next_from: '2026-10-19'
